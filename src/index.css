@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Abhaya Libre", serif;
+  --font-script: "Abhaya Libre", cursive;
+  --font-sans: "Abhaya Libre", sans-serif;
+  --font-cinzel: "Abhaya Libre", serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-playball: "Abhaya Libre", cursive;
+  --font-sinhala: "Abhaya Libre";
+
+  --color-sage: #8FAF8A;
+  --color-blush: #F2C2CB;
+  --color-paper: #ffffff;
+
+  --color-theme-50: #fff5f2;
+  --color-theme-100: #ffe8e1;
+  --color-theme-200: #ffd1c1;
+  --color-theme-300: #F2AE66;
+  /* User Golden Orange */
+  --color-theme-400: #fd9b7e;
+  --color-theme-500: #FD8A6B;
+  /* User Coral */
+  --color-theme-600: #ea5a7a;
+  --color-theme-700: #C30E59;
+  /* User Deep Magenta */
+  --color-theme-800: #a10b4a;
+  --color-theme-900: #7d0939;
+}
+
+:root {
+  background-color: var(--color-paper);
+  color: #3E5539;
+  font-family: var(--font-sinhala);
+}
+
+body,
+input,
+textarea,
+button {
+  font-family: "Abhaya Libre", Arial, sans-serif !important;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+}
+
+.serif {
+  font-family: var(--font-serif);
+}
+
+.script {
+  font-family: var(--font-script);
+}
+
+
+.clip-path-envelope {
+  clip-path: polygon(0 0, 50% 100%, 100% 0);
+}
+
+.clip-path-envelope-bottom {
+  clip-path: polygon(0 100%, 50% 0, 100% 100%);
+}
+
+/* 3D Transform Utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+
+
+.website-shell {
+  background: #fff8eb;
+  isolation: isolate;
+}
+
+.website-shell::before,
+.website-shell::after {
+  content: "";
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 50%;
+  z-index: -1;
+  pointer-events: none;
+  background: url('/manel.png') left center / max(100vw, 66.67lvh) auto no-repeat;
+  mask-image: linear-gradient(to right, black 8%, #0003 43%, transparent 75%);
+}
+
+.website-shell::after {
+  left: auto;
+  right: 0;
+  background-position: right center;
+  mask-image: linear-gradient(to left, black 8%, #0003 43%, transparent 75%);
+}
+
+@media (min-aspect-ratio: 1/1) {
+  .website-shell::before,
+  .website-shell::after {
+    background-size: max(66.67lvh, 60vw) auto;
+  }
+}
+
+.website-shell > section {
+  text-shadow: 0 1px 4px #fffaf1;
+}
+
+
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: 900px;
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-paper);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-sage);
+  opacity: 0.3;
+  border-radius: 10px;
+}
+
+.font-numeric {
+  font-family: "Montserrat", "Inter", sans-serif !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  font-family: "Apex", sans-serif !important;
+}
+
+.mask-gradient {
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
