@@ -5,7 +5,7 @@ import { Sparkles, MapPin, Calendar, Clock, ChevronDown, Mail, Send, Church } fr
 
 import { INVITATION, formatPhone, mapEmbed, mapLink, readGuestFromUrl } from "./invitation";
 
-const backgroundMusic = "/handawaka-various-artists.mp3";
+const backgroundMusic = "/hiru-mal-kiniththak-dara-ruwan-hettiarachchi-umaria-sinhawansa.mp3";
 // Paste the Web app URL from Apps Script → Deploy → Manage deployments (ends with /exec)
 // Empty = online RSVP/wishes are off and guests are asked to call the families instead.
 const googleScriptUrl: string = "";
